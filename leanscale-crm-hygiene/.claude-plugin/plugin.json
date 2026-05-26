@@ -1,0 +1,16 @@
+{
+  "name": "leanscale-crm-hygiene",
+  "version": "0.1.0",
+  "description": "Automated CRM hygiene — activity capture, stage accuracy, deduplication, enrichment backlog, account hierarchy mapping.",
+  "author": "Yaseen Arshad (LeanScale)",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/verify-connectors.sh" }
+        ]
+      }
+    ]
+  }
+}

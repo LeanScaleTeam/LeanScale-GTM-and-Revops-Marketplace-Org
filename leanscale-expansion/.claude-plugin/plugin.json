@@ -1,0 +1,16 @@
+{
+  "name": "leanscale-expansion",
+  "version": "0.1.0",
+  "description": "Existing-customer revenue motion — renewal management, upsell, cross-sell, references, case studies, referrals, champion job-change play, expansion reporting.",
+  "author": "Yaseen Arshad (LeanScale)",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/verify-connectors.sh" }
+        ]
+      }
+    ]
+  }
+}

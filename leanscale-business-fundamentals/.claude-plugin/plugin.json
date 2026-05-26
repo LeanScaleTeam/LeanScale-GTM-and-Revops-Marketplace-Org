@@ -1,0 +1,16 @@
+{
+  "name": "leanscale-business-fundamentals",
+  "version": "0.1.0",
+  "description": "Strategic business fundamentals — positioning, ICP/market selection, product strategy, narrative, pricing/packaging, GTM org design, growth model. Advisory layer above the funnel — typically sold to CEOs/founders.",
+  "author": "Yaseen Arshad (LeanScale)",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/verify-connectors.sh" }
+        ]
+      }
+    ]
+  }
+}

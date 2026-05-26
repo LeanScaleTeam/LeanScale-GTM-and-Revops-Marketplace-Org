@@ -1,0 +1,24 @@
+{
+  "name": "leanscale-deal-desk",
+  "version": "0.1.0",
+  "description": "Deal desk automation for client teams — approval checks, contract structuring, and rep coaching on payment/billing/discount levers.",
+  "author": "Yaseen Arshad (LeanScale)",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/verify-connectors.sh" }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Skill|Task",
+        "hooks": [
+          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/approval-audit-log.sh" }
+        ]
+      }
+    ]
+  }
+}
