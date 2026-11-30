@@ -8,7 +8,7 @@
       {
         "matcher": "Skill",
         "hooks": [
-          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/verify-connectors.sh" }
+          { "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/verify-connectors.sh\"" }
         ]
       }
     ],
@@ -16,7 +16,7 @@
       {
         "matcher": "Skill|Task",
         "hooks": [
-          { "type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/hooks/approval-audit-log.sh" }
+          { "type": "command", "command": "\"${CLAUDE_PLUGIN_ROOT}/hooks/approval-audit-log.sh\"" }
         ]
       }
     ]
